@@ -1,1 +1,1 @@
-Welcome to the Proyecto-II-Build-A-Tree- wiki!
+En este proyecto se necesita desarrolla un juego parecido a Super Smash bros. Los jugadores se mueven en un plano 2D y saltan en plataformas. Estos pueden empujar
