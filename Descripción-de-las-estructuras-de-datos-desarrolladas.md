@@ -126,31 +126,90 @@ El Árbol AVL es un Árbol Binario de búsqueda con la diferencia de tener un fa
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-### Árbol AVL
-
-
 ### Árbol Splay
-Este se utiliza para guardar  Este al igual cuenta con los métodos básicos, como Insertar y delete, pero ademas de esos cuenta con sus métodos para su rotación, Zig, Zig-Zag y Zig-Zig.
+Este se utiliza para guardar  Este al igual cuenta con los métodos básicos, como Insertar y delete, pero ademas de esos cuenta con sus métodos para su rotación, Zig, Zig-Zag y Zig-Zig, que le permite ubicar el último nodo visitado en la sima del árbol(inclusive cuando el último visitado es el ultimo que se elimina).
+
+**En el  proyecto se utiliza** para brindar puntos a los jugadores según la cantidad de elementos  que agreguen armando dicho árbol. 
+
+
+`
+  public void remove(Key key) {
+        if (root == null) return; // empty tree
+        
+        root = splay(root, key);
+
+        int cmp = key.compareTo(root.key);
+        
+        if (cmp == 0) {
+            if (root.left == null) {
+                root = root.right;
+            } 
+            else {
+                Node x = root.right;
+                root = root.left;
+                splay(root, key);
+                root.right = x;
+            }
+        }
+
+        // else: it wasn't in the tree to remove
+    }
+    
+    
+
+    private Node splay(Node h, Key key) {
+        if (h == null) return null;
+
+        int cmp1 = key.compareTo(h.key);
+
+        if (cmp1 < 0) {
+            // key not in tree, so we're done
+            if (h.left == null) {
+                return h;
+            }
+            int cmp2 = key.compareTo(h.left.key);
+            if (cmp2 < 0) {
+                h.left.left = splay(h.left.left, key);
+                h = rotateRight(h);
+            }
+            else if (cmp2 > 0) {
+                h.left.right = splay(h.left.right, key);
+                if (h.left.right != null)
+                    h.left = rotateLeft(h.left);
+            }
+            
+            if (h.left == null) return h;
+            else                return rotateRight(h);
+        }
+
+        else if (cmp1 > 0) { 
+            // key not in tree, so we're done
+            if (h.right == null) {
+                return h;
+            }
+
+            int cmp2 = key.compareTo(h.right.key);
+            if (cmp2 < 0) {
+                h.right.left  = splay(h.right.left, key);
+                if (h.right.left != null)
+                    h.right = rotateRight(h.right);
+            }
+            else if (cmp2 > 0) {
+                h.right.right = splay(h.right.right, key);
+                h = rotateLeft(h);
+            }
+            
+            if (h.right == null) return h;
+            else                 return rotateLeft(h);
+        }
+
+        else return h;
+    }
+
+`
+
+
+### Árbol  B
+
+
+
