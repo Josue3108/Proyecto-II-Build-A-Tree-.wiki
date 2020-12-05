@@ -1,1 +1,1 @@
-![](https://github.com/Josue3108/Proyecto-II-Build-A-Tree-/blob/main/Diagrama%20de%20Arquitectura.png)Diagrama
+![](https://github.com/JafetDS/ImagesProyec/blob/main/Diagrama%20de%20Arquitectura.png)Diagrama
