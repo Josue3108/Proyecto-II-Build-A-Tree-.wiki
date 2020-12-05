@@ -1,1 +1,3 @@
 * Al iniciar el proyecto, no sabíamos cómo programar un socket en C#. De hecho muchos no habíamos programado nada en C#. Primero vimos una gran cantidad de tutoriales específicamente del uso de sockets en ese lenguaje, luego 
+
+* Al inicio del proyecto se decidio en grupo utilizar unity como motor gráfico para el desarrollo del programa. Muchos no habíamos utilizado unity en algún proyecto. Primero se vieron muchos tutoriales para unity y se utilizó algunos ejemplos dados por Unity para entender el funcionamiento del sistema. 
