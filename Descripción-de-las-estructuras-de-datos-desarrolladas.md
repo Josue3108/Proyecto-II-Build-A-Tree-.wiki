@@ -3,7 +3,9 @@
 
 ### Nodo:
 `
-public class NodeTree<T>  {
+
+
+    public class NodeTree<T>  {
     private T Data;
     private NodeTree right;
     private NodeTree left;
