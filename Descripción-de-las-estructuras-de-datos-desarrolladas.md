@@ -12,6 +12,8 @@
     private int heigh;
 
 
+    
+
     public NodeTree(T Data) {
         this.Data = Data;
     }
