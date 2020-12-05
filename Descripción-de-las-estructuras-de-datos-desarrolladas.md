@@ -131,7 +131,7 @@ Este se utiliza para guardar  Este al igual cuenta con los métodos básicos, co
 
 **En el  proyecto se utiliza** para brindar puntos a los jugadores según la cantidad de elementos  que agreguen armando dicho árbol. 
 
-
+#### Metodo delete árbol Splay
 `
   public void remove(Key key) {
         if (root == null) return; // empty tree
@@ -210,6 +210,85 @@ Este se utiliza para guardar  Este al igual cuenta con los métodos básicos, co
 
 
 ### Árbol  B
+
+Los árboles-B son árboles de búsqueda de m ramas, y cada nodo puede almacenar un máximo de m-1 claves.
+Las características que debe cumplir un árbol-B son:
+Un parámetro muy importante en los árboles-B es el ORDEN (m). El orden de un árbol-B es el número máximo de ramas que pueden partir de un nodo.
+Si de un nodo de un árbol-b parten n ramas, ese nodo contendrá n-1 claves.
+El árbol está ordenado.
+Todos los nodos terminales, (nodos hoja), están en el mismo nivel.
+Todos los nodos intermedios, excepto el raiz, deben tener entre m/2 y m ramas no nulas.
+El máximo número de claves por nodo es m-1.
+El mínimo número de claves por nodo es (m/2)-1.
+La profundidad (h) es el número máximo de consultas para encontrar una clave.
+
+**En el  proyecto se utiliza** para brindar puntos a los jugadores según los niveles que lleguen a armar en  dicho árbol. 
+
+#### Nodo árbol B
+
+
+`
+    class BTreeNode {
+    int[] keys; // An array of keys
+    int t; // Minimum degree (defines the range for number of keys)
+    BTreeNode[] C; // An array of child pointers
+    int n; // Current number of keys
+    boolean leaf; // Is true when node is leaf. Otherwise false
+ 
+    // Constructor
+    BTreeNode(int t, boolean leaf) {
+        this.t = t;
+        this.leaf = leaf;
+        this.keys = new int[2 * t - 1];
+        this.C = new BTreeNode[2 * t];
+        this.n = 0;
+    }
+ 
+    // A function to traverse all nodes in a subtree rooted with this node
+    public void traverse() {
+ 
+        // There are n keys and n+1 children, travers through n keys
+        // and first n children
+        int i = 0;
+        for (i = 0; i < this.n; i++) {
+ 
+            // If this is not leaf, then before printing key[i],
+            // traverse the subtree rooted with child C[i].
+            if (this.leaf == false) {
+                C[i].traverse();
+            }
+            System.out.print(keys[i] + " ");
+        }
+ 
+        // Print the subtree rooted with last child
+        if (leaf == false)
+            C[i].traverse();
+    }
+ 
+    // A function to search a key in the subtree rooted with this node.
+    BTreeNode search(int k) { // returns NULL if k is not present.
+ 
+        // Find the first key greater than or equal to k
+        int i = 0;
+        while (i < n && k > keys[i])
+            i++;
+ 
+        // If the found key is equal to k, return this node
+        if (keys[i] == k)
+            return this;
+ 
+        // If the key is not found here and this is a leaf node
+        if (leaf == true)
+            return null;
+ 
+        // Go to the appropriate child
+        return C[i].search(k);
+ 
+    }
+}
+
+
+`
 
 
 
