@@ -31,6 +31,7 @@ La clase utilizada para modelar esta estructura contiene únicamente un atributo
 
 #### Método para buscar un nodo
 `
+
         public NodeTree<T> getNode(T data){
             return getNodeaux(this.root,data);
         }
