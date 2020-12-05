@@ -30,7 +30,8 @@ Consiste en una estructura de Datos jerarquica cuya característica principal es
 La clase utilizada para modelar esta estructura contiene únicamente un atributo: la raíz. Este es de tipo NodeTree, el cual es el nodo a utilizar para todas las estructuras de datos que se desarrollaron el el proyecto. Los métodos de esta estructura son el getter y el setter para la raíz y el método insertar. El método insertar, al ser un árbol binario de búsqueda, se desplaza hacia el nodo izquierdo de la raíz, si esta es mayor al nodo a insertar, hacia el nodo derecho de la raíz si ésta es menor al nodo a insertar, o termina la inserción sin realizar ningún cambio si el nodo es igual a la raíz. Esto se repite por todos los subárboles hasta llegar a que el nodo a comparar sea un nodo hoja, en el cual se insertará a la derecha si es mayor a éste o a la izquierda si es menor a éste. 
 
 
-**En el  proyecto se utiliza** para brindar puntos a los jugadores según la profundidad que lleguen armando dicho arbol. 
+####**En el  proyecto se utiliza:**
+Para brindar puntos a los jugadores según la profundidad que lleguen armando dicho arbol. 
 
 #### Método para buscar un nodo
 `
@@ -64,7 +65,8 @@ La clase utilizada para modelar esta estructura contiene únicamente un atributo
 El Árbol AVL es un Árbol Binario de búsqueda con la diferencia de tener un factor de balanceo en cada nodo que es determinado por la profundidad de su sub-árbol izquierdo menos su sub-árbol derecho, si el factor  está no es [-1,0,1] este hace una serie de permutaciones para arreglarlo.
 
 
-**En el  proyecto se utiliza** para brindar puntos a los jugadores según la cantidad de elementos  que agreguen armando dicho árbol. 
+####**En el  proyecto se utiliza:**
+Para brindar puntos a los jugadores según la cantidad de elementos  que agreguen armando dicho árbol. 
 
 #### Metodo insertar
 
@@ -129,7 +131,8 @@ El Árbol AVL es un Árbol Binario de búsqueda con la diferencia de tener un fa
 ### Árbol Splay
 Este se utiliza para guardar  Este al igual cuenta con los métodos básicos, como Insertar y delete, pero ademas de esos cuenta con sus métodos para su rotación, Zig, Zig-Zag y Zig-Zig, que le permite ubicar el último nodo visitado en la sima del árbol(inclusive cuando el último visitado es el ultimo que se elimina).
 
-**En el  proyecto se utiliza** para brindar puntos a los jugadores según la cantidad de elementos  que agreguen armando dicho árbol. 
+####**En el  proyecto se utiliza:**
+Para brindar puntos a los jugadores según la cantidad de elementos  que agreguen armando dicho árbol. 
 
 #### Metodo delete árbol Splay
 `
@@ -222,7 +225,8 @@ El máximo número de claves por nodo es m-1.
 El mínimo número de claves por nodo es (m/2)-1.
 La profundidad (h) es el número máximo de consultas para encontrar una clave.
 
-**En el  proyecto se utiliza** para brindar puntos a los jugadores según los niveles que lleguen a armar en  dicho árbol. 
+####**En el  proyecto se utiliza:**
+Para brindar puntos a los jugadores según los niveles que lleguen a armar en  dicho árbol. 
 
 #### Nodo árbol B
 
