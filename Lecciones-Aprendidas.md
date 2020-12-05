@@ -1,1 +1,1 @@
-lecciones aprendidas
+* Al iniciar el proyecto, no sabíamos cómo programar un socket en C#. De hecho muchos no habíamos programado nada en C#. Primero vimos una gran cantidad de tutoriales específicamente del uso de sockets en ese lenguaje, luego
