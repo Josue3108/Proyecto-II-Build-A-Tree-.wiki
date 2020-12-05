@@ -2,4 +2,4 @@
 
 * Al inicio del proyecto se decidio en grupo utilizar unity como motor gráfico para el desarrollo del programa. Muchos no habíamos utilizado unity en algún proyecto. Primero se vieron muchos tutoriales para unity y se utilizó algunos ejemplos dados por Unity para entender el funcionamiento del sistema. 
 
-* Como habilitar el uso de controles para la jugabilidad y el multijugador local. Dentro de los tutoriales vistos de Unity no se encontro mucha información del tema por lo que no se tenia una idea muy clara de como implementarlo. Se investigo del nuevo input system de Unity el cual traia estas funciones implementadas.
+* Como habilitar el uso de controles para la jugabilidad y el multijugador local. Dentro de los tutoriales vistos de Unity no se encontró mucha información del tema por lo que no se tenía una idea muy clara de como implementarlo. Se investigó del nuevo input system de Unity el cual traía estas funciones implementadas.
