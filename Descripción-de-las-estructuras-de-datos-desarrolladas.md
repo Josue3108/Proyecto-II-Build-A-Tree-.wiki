@@ -31,7 +31,7 @@ La clase utilizada para modelar esta estructura contiene únicamente un atributo
 
 
 #### **En el  proyecto se utiliza:**
-Para brindar puntos a los jugadores según la profundidad que lleguen armando dicho arbol. 
+Para brindar puntos a los jugadores según la profundidad que lleguen a armar de dicho árbol. 
 
 #### Método para buscar un nodo
 `
